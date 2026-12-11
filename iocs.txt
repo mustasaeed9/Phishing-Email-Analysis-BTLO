@@ -1,0 +1,13 @@
+# Defanged Indicators of Compromise - Phishing Email Analysis (BTLO)
+
+[IP Addresses]
+103[.]9[.]171[.]10
+
+[Hostnames / Domains]
+c5s2-1e-syd[.]hosting-services[.]net[.]au
+35000usdperwwekpodf[.]blogspot[.]sg
+35000usdperwwekpodf[.]blogspot[.]co[.]il
+
+[URLs]
+hxxps://35000usdperwwekpodf[.]blogspot[.]sg?p=9swg
+hxxps://35000usdperwwekpodf[.]blogspot[.]co[.]il?o=0hnd
